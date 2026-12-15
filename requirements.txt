@@ -1,0 +1,6 @@
+google-genai
+duckdb
+pandas
+flask
+langgraph
+sqlglot
